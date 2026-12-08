@@ -39,5 +39,5 @@ Transcription/translation, game-playing (chess/Go/StarCraft), autonomous vehicle
 1. `00_what_is_ai_and_how_it_works.md` — AI as a field, the training loop, AI history, AI/ML/DL/GenAI nesting, use cases, IDP example
 2. `01_cheatsheet.md` — this file
 
-Deeper ML mechanics (types of learning, model training details, metrics): `6. ai_and_machine_learning/`.
-GenAI/LLM internals (tokenization, embeddings, diffusion models): `3. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`.
+Deeper ML mechanics (types of learning, model training details, metrics): `06. ai_and_machine_learning/`.
+GenAI/LLM internals (tokenization, embeddings, diffusion models): `03. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`.

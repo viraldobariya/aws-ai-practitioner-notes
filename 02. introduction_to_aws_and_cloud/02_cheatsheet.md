@@ -41,4 +41,4 @@ AWS secures the cloud (hardware, data centers, the managed service's own infra).
 3. `02_cheatsheet.md` — this file
 
 Deeper IAM/security notes: `/home/viral/mydata/devops/aws developer associate/AWS-SAA-Notes/dva_04_iam_and_cli/` and `17. iam_advanced/`.
-Bedrock-specific auth/IAM (access keys, roles, SigV4, credential delivery): `3. amazon_bedrock_and_genai/09_bedrock_authentication_and_access.md`.
+Bedrock-specific auth/IAM (access keys, roles, SigV4, credential delivery): `03. amazon_bedrock_and_genai/09_bedrock_authentication_and_access.md`.

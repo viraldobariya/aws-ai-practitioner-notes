@@ -53,10 +53,10 @@ Don't treat #1 as sufficient on its own in production — it reduces risk, Guard
 
 ## Cross-references into the Bedrock module
 
-- Full inference-parameter table (temperature, Top P, Top K, frequency/presence penalty, seed, structured output, tools) → `3. amazon_bedrock_and_genai/01_bedrock_overview_and_model_playground.md`
-- Full RAG/Knowledge Base mechanics (vector DBs, chunking, retrieval tuning) → `3. amazon_bedrock_and_genai/04_bedrock_rag_and_knowledge_bases.md`
-- Guardrails' Prompt Attack filter and the other five policies → `3. amazon_bedrock_and_genai/05_bedrock_guardrails_agents_and_monitoring.md`
-- Why generation is non-deterministic (next-token prediction) → `3. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`
+- Full inference-parameter table (temperature, Top P, Top K, frequency/presence penalty, seed, structured output, tools) → `03. amazon_bedrock_and_genai/01_bedrock_overview_and_model_playground.md`
+- Full RAG/Knowledge Base mechanics (vector DBs, chunking, retrieval tuning) → `03. amazon_bedrock_and_genai/04_bedrock_rag_and_knowledge_bases.md`
+- Guardrails' Prompt Attack filter and the other five policies → `03. amazon_bedrock_and_genai/05_bedrock_guardrails_agents_and_monitoring.md`
+- Why generation is non-deterministic (next-token prediction) → `03. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`
 
 ## Files in this module
 

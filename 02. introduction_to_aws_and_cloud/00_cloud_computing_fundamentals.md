@@ -46,7 +46,7 @@ The classic **IaaS / PaaS / SaaS** ladder, and what's actually "managed by you" 
 | AWS example | Amazon EC2 | Elastic Beanstalk | Many AWS AI services (e.g. Rekognition) |
 | Other examples | GCP, Azure, DigitalOcean, Linode | Heroku, Google App Engine, Windows Azure | Gmail, Dropbox, Zoom |
 
-**IaaS** gives you the raw building blocks — networking, compute, storage — with the highest flexibility and the closest parallel to running your own on-premises servers, just rented instead of owned. **PaaS** removes infrastructure management entirely, so you focus purely on deploying and running your own application code. **SaaS** is a complete, ready-to-use product you consume as-is — and it's worth specifically noting that most of the managed AI services covered in `7. aws_managed_ai_services/` (Rekognition, Comprehend, Transcribe, and the rest) are themselves SaaS from the customer's point of view: you call an API and get a result, with zero infrastructure of your own to run or scale.
+**IaaS** gives you the raw building blocks — networking, compute, storage — with the highest flexibility and the closest parallel to running your own on-premises servers, just rented instead of owned. **PaaS** removes infrastructure management entirely, so you focus purely on deploying and running your own application code. **SaaS** is a complete, ready-to-use product you consume as-is — and it's worth specifically noting that most of the managed AI services covered in `07. aws_managed_ai_services/` (Rekognition, Comprehend, Transcribe, and the rest) are themselves SaaS from the customer's point of view: you call an API and get a result, with zero infrastructure of your own to run or scale.
 
 ## Cloud pricing fundamentals
 

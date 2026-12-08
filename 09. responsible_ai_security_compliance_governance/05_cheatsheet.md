@@ -55,7 +55,7 @@ Version control · Automation · Continuous Integration · Continuous Delivery �
 - **Poisoning is a training-time attack; prompt injection/hijacking is an inference-time attack.** Don't confuse the two even though both are "malicious input."
 - **Prompt leaking ≠ prompt injection.** Leaking exposes *your* system prompt to the user; injection is the user smuggling instructions *into* the model.
 - **Governance vs. Compliance:** Governance is the broader policy/oversight function; Compliance is the specific act of meeting a named regulation.
-- **This module's Guardrails content lives in the Bedrock module** (`3. amazon_bedrock_and_genai/05_bedrock_guardrails_agents_and_monitoring.md`) — don't expect a duplicate explanation here; this module covers the *why* and the surrounding governance context instead.
+- **This module's Guardrails content lives in the Bedrock module** (`03. amazon_bedrock_and_genai/05_bedrock_guardrails_agents_and_monitoring.md`) — don't expect a duplicate explanation here; this module covers the *why* and the surrounding governance context instead.
 - **Classical ML performance metrics (accuracy/precision/recall/F1)** are explained in full in the AI and Machine Learning module — this module only covers them from the "monitoring AI systems in production" angle.
 
 ## Module files

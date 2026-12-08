@@ -69,7 +69,7 @@ Collect & Prepare  →  Build & Train  →  Deploy & Monitor
 - **Canvas's "ready-to-use models" aren't Canvas's own** — they're Rekognition/Comprehend/Textract, surfaced no-code.
 - **Real-time vs. Serverless inference** — both are low-latency; the real difference is cost shape (always-on vs. pay-for-sporadic-use) and cold-start tolerance, not raw latency.
 - **AMT saves money two ways** — not just "finds better hyperparameters faster," but specifically **early-stopping** kills bad configurations before they finish burning compute.
-- **Ground Truth → RLHF** — Ground Truth collects the human preference data; that data becomes the reward signal for Reinforcement Fine-Tuning-style training (see `3. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md`).
+- **Ground Truth → RLHF** — Ground Truth collects the human preference data; that data becomes the reward signal for Reinforcement Fine-Tuning-style training (see `03. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md`).
 - **SageMaker AI is a rename, not a new service** — same APIs/console URLs as the old "Amazon SageMaker." Don't assume a feature changed just because the name did.
 
 ## Related files in this module

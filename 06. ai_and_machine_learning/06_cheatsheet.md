@@ -59,7 +59,7 @@ Business problem → ML problem framing → data collection/prep → feature eng
 
 ## Hyperparameters vs. inference settings vs. learned parameters
 
-Already covered in depth in the Bedrock module — don't re-derive it, just recall the three-way split: **learned parameters** (weights/biases, what the model *is*) vs. **hyperparameters** (learning rate, batch size, epochs, regularization — chosen before training) vs. **inference-time decoding settings** (temperature, Top P, Top K — chosen per API call). Full breakdown: `3. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md` and `01_bedrock_overview_and_model_playground.md`.
+Already covered in depth in the Bedrock module — don't re-derive it, just recall the three-way split: **learned parameters** (weights/biases, what the model *is*) vs. **hyperparameters** (learning rate, batch size, epochs, regularization — chosen before training) vs. **inference-time decoding settings** (temperature, Top P, Top K — chosen per API call). Full breakdown: `03. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md` and `01_bedrock_overview_and_model_playground.md`.
 
 ## Inferencing
 
@@ -71,10 +71,10 @@ Deterministic, exactly-computable problems (a probability calculation, a closed-
 
 ## Where this module hands off to others
 
-- Diffusion models, tokenization, embeddings, transformer deep dive specifics for GenAI → `3. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`
-- ROUGE/BLEU/BERTScore/Perplexity, LLM-as-judge, business metrics → `3. amazon_bedrock_and_genai/06_bedrock_model_evaluation.md`
-- SFT/CPT/Distillation/RFT, epochs/batch/learning rate math, parameters vs. hyperparameters → `3. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md`
-- SageMaker Automatic Model Tuning (the managed version of hyperparameter search) → `8. amazon_sagemaker/`
+- Diffusion models, tokenization, embeddings, transformer deep dive specifics for GenAI → `03. amazon_bedrock_and_genai/00_genai_concepts_and_fundamentals.md`
+- ROUGE/BLEU/BERTScore/Perplexity, LLM-as-judge, business metrics → `03. amazon_bedrock_and_genai/06_bedrock_model_evaluation.md`
+- SFT/CPT/Distillation/RFT, epochs/batch/learning rate math, parameters vs. hyperparameters → `03. amazon_bedrock_and_genai/03_bedrock_model_customization_and_fine_tuning.md`
+- SageMaker Automatic Model Tuning (the managed version of hyperparameter search) → `08. amazon_sagemaker/`
 
 ## Files in this module
 
